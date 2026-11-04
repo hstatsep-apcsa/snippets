@@ -1,5 +1,5 @@
 public static void longestStreak(String str){
-  String letter = str.substring(i,i+1);
+  String letter = str.substring(0,1);
   int maxStreak = 1;
   int currentStreak = 1;
 
